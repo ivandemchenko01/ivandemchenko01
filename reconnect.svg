@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="174" viewBox="0 0 780 174">
+<title>How the MeetWave SDK recovers from a connection drop</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .flow {animation:move 4s ease-in-out infinite}
+ .fill {animation:buffer 4s ease-in-out infinite;transform-origin:303px 0}
+}
+@keyframes move {0%{stroke-dashoffset:63}100%{stroke-dashoffset:0}}
+@keyframes buffer {0%,100%{transform:scaleX(.1)}42%,54%{transform:scaleX(1)}}
+</style>
+<rect width="780" height="174" rx="18" fill="#0f243f"/>
+<g fill="none" stroke-linecap="round" stroke-width="4">
+<path stroke="#74e8d6" d="M36 74H68m10-6v12m10-29v46m10-35v24m10-42v60m10-42v24m10-33v42m10-32v22m10-4V67m10-11v36m10-27v18m10-9h22"/>
+<path class="flow" stroke="#889cb9" stroke-dasharray="8 13" d="M225 74h53m226 0h53"/>
+<path stroke="#ffbd89" d="M244 65l18 18m-18 0l18-18"/>
+<rect x="302" y="49" width="178" height="50" rx="9" stroke="#ffbd89" stroke-width="2"/>
+<path class="fill" stroke="#ffbd89" stroke-width="28" stroke-linecap="butt" stroke-dasharray="10 5" d="M313 74h160"/>
+<path stroke="#74e8d6" d="M593 51h98m-98 22h83m-83 22h52"/>
+<circle cx="710" cy="85" r="23" stroke="#74e8d6"/>
+<path stroke="#74e8d6" d="M699 85l8 8 15-17"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="23" fill="#edf7ff" text-anchor="middle">
+<text x="118" y="142">Recording</text><text x="391" y="142">Offline buffer</text><text x="658" y="142">Back in sync</text>
+</g></svg>

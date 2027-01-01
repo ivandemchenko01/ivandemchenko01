@@ -1,37 +1,36 @@
 <img src="./wave.svg" width="100%" alt="Ivan Demchenko — Full-stack engineer" />
 
-I’m the [solo founder of MeetWave](https://meetwave.io/about). It records calls on your computer without a bot joining the meeting. Ask **“What did we promise the client?”** and you can [jump from each answer to the moment someone said it](https://meetwave.io/features/chat-with-meeting-notes).
+<p align="center">
+  <strong>Solo founder of <a href="https://meetwave.io/about">MeetWave</a></strong> · I build speech tools for the web and desktop.<br>
+  <sub>TypeScript &nbsp; / &nbsp; Node.js &nbsp; / &nbsp; React &nbsp; / &nbsp; .NET &nbsp; / &nbsp; AWS</sub>
+</p>
 
-I’ve been building MeetWave since 2025, from the Windows app and Chrome extension to the speech API. I also answer the support emails.
+<p align="center">
+  <a href="https://meetwave.io/?ref=github"><img src="./meetwave.svg" width="384" alt="Try MeetWave. Example call turned into a task for Maya to send the build by Friday."></a>
+  <a href="./activity.stl"><img src="./activity.svg" width="384" alt="Rotate my GitHub calendar in 3D. 10,651 contributions, 281 active days, 61-day streak. Snapshot from 1 January 2027."></a>
+</p>
 
-**Stack** &nbsp; TypeScript · Node.js · React · .NET · AWS
-
-[Try MeetWave](https://meetwave.io/?ref=github) · [API docs](https://developers.meetwave.io/docs/transcriptions) · [LinkedIn](https://www.linkedin.com/in/ivan-demchenko-3299711b3/) · [Email me](mailto:ivan.demchenko.dev@gmail.com)
-
-### Live transcription on unreliable Wi-Fi
-
-People keep talking when the connection drops. I built the [JavaScript and Python SDKs](https://developers.meetwave.io/docs/streaming-sdk) to buffer up to **two minutes of audio** and resend it when the connection returns.
+<p align="center">
+  <a href="https://developers.meetwave.io/docs/streaming-sdk"><strong>Streaming SDKs</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/meet-wave/meetwave-obsidian"><strong>Obsidian plugin</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ivan-demchenko-3299711b3/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:ivan.demchenko.dev@gmail.com">Email</a>
+</p>
 
 <details>
-<summary>What happens if the connection drops mid-sentence?</summary>
+<summary>View the latest GitHub stats and contributions calendar</summary>
 
-Imagine a laptop switching from office Wi-Fi to a hotspot during a call. The microphone keeps feeding the SDK while it reconnects. The client holds on to audio the server hasn’t confirmed storing yet.
-
-For recoverable disconnects, the SDK makes up to six attempts, spacing them 0.5 to 8 seconds apart. When the session resumes, the client resends the buffered audio. An app listening for `final` events won’t receive the same completed phrase twice.
+<p align="center">
+  <img src="./github-metrics.svg" width="480" alt="Latest GitHub activity and contributions calendar, updated by GitHub Actions">
+</p>
 
 </details>
 
-### Syncing meeting notes with Obsidian
-
-If you check off a task in Obsidian, the next sync should **keep it checked**. My [open-source TypeScript plugin](https://github.com/meet-wave/meetwave-obsidian) also finds a note after you move or rename it.
-
 <details>
-<summary>How the plugin handles edits, moves and renames</summary>
+<summary>What happens when Wi-Fi drops mid-call?</summary>
 
-The plugin finds the note by its `meetwave_id` and only replaces the text between two markers. Remove either marker and the plugin leaves the whole note alone.
+<img src="./reconnect.svg" width="100%" alt="Illustration. The connection drops, the SDK buffers audio, then reconnects and resends the missing audio." />
 
-Inside that block, the plugin matches tasks by text and carries over their completion dates. That’s why renaming a file works, but changing the wording of a task can break the match.
-
-[Read the merge logic](https://github.com/meet-wave/meetwave-obsidian/blob/d477c62dcf81395290cf6bd13ba51a051bcfe79d/src/sync/managed.ts#L24-L55) · [See the sync tests](https://github.com/meet-wave/meetwave-obsidian/blob/d477c62dcf81395290cf6bd13ba51a051bcfe79d/src/sync/engine.test.ts#L99-L145) · [View a synced note](https://github.com/meet-wave/meetwave-obsidian/blob/main/docs/screenshots/01-note.png)
+The [JavaScript and Python SDKs](https://developers.meetwave.io/docs/streaming-sdk) hold up to **two minutes of audio** while reconnecting. The app receives each finished phrase once.
 
 </details>
