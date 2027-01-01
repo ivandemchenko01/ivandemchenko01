@@ -1,14 +1,37 @@
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ivan-demchenko-3299711b3) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ivan.demchenko.dev@gmail.com) 
+<img src="./wave.svg" width="100%" alt="Ivan Demchenko — Full-stack engineer" />
 
-# 📊 GitHub Stats (one year):
+I’m the [solo founder of MeetWave](https://meetwave.io/about). It records calls on your computer without a bot joining the meeting. Ask **“What did we promise the client?”** and you can [jump from each answer to the moment someone said it](https://meetwave.io/features/chat-with-meeting-notes).
 
-<img src="github-metrics.svg" />
+I’ve been building MeetWave since 2025, from the Windows app and Chrome extension to the speech API. I also answer the support emails.
 
+**Stack** &nbsp; TypeScript · Node.js · React · .NET · AWS
 
-# 💻 Tech Stack:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Nx](https://img.shields.io/badge/nx-143055?style=for-the-badge&logo=nx&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+[Try MeetWave](https://meetwave.io/?ref=github) · [API docs](https://developers.meetwave.io/docs/transcriptions) · [LinkedIn](https://www.linkedin.com/in/ivan-demchenko-3299711b3/) · [Email me](mailto:ivan.demchenko.dev@gmail.com)
 
+### Live transcription on unreliable Wi-Fi
 
+People keep talking when the connection drops. I built the [JavaScript and Python SDKs](https://developers.meetwave.io/docs/streaming-sdk) to buffer up to **two minutes of audio** and resend it when the connection returns.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<details>
+<summary>What happens if the connection drops mid-sentence?</summary>
+
+Imagine a laptop switching from office Wi-Fi to a hotspot during a call. The microphone keeps feeding the SDK while it reconnects. The client holds on to audio the server hasn’t confirmed storing yet.
+
+For recoverable disconnects, the SDK makes up to six attempts, spacing them 0.5 to 8 seconds apart. When the session resumes, the client resends the buffered audio. An app listening for `final` events won’t receive the same completed phrase twice.
+
+</details>
+
+### Syncing meeting notes with Obsidian
+
+If you check off a task in Obsidian, the next sync should **keep it checked**. My [open-source TypeScript plugin](https://github.com/meet-wave/meetwave-obsidian) also finds a note after you move or rename it.
+
+<details>
+<summary>How the plugin handles edits, moves and renames</summary>
+
+The plugin finds the note by its `meetwave_id` and only replaces the text between two markers. Remove either marker and the plugin leaves the whole note alone.
+
+Inside that block, the plugin matches tasks by text and carries over their completion dates. That’s why renaming a file works, but changing the wording of a task can break the match.
+
+[Read the merge logic](https://github.com/meet-wave/meetwave-obsidian/blob/d477c62dcf81395290cf6bd13ba51a051bcfe79d/src/sync/managed.ts#L24-L55) · [See the sync tests](https://github.com/meet-wave/meetwave-obsidian/blob/d477c62dcf81395290cf6bd13ba51a051bcfe79d/src/sync/engine.test.ts#L99-L145) · [View a synced note](https://github.com/meet-wave/meetwave-obsidian/blob/main/docs/screenshots/01-note.png)
+
+</details>
