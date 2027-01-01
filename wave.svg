@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 360" width="1080" height="360" role="img" aria-labelledby="title">
-<title id="title">Ivan Demchenko — Full-stack engineer</title>
+<title id="title">Ivan Demchenko — Product AI Engineer</title>
 <style>
 @media (prefers-reduced-motion: no-preference) {
   .far { animation: drift 12s ease-in-out infinite alternate }
@@ -281,10 +281,18 @@
     <text x="54" y="128">Ivan</text>
     <text x="51" y="217">Demchenko</text>
   </g>
-  <g stroke="#6ff4e0" stroke-width="4.5" stroke-linecap="round">
-    <path d="M59 275v6m8-14v22m8-29v36m8-26v16m8-22v28m8-18v8"/>
+  <g transform="translate(54 251) scale(.09766)">
+  <defs><clipPath id="disc"><circle cx="256" cy="256" r="250"/></clipPath></defs>
+  <circle cx="256" cy="256" r="250" fill="#dbe9fd"/>
+  <g clip-path="url(#disc)">
+    <g transform="translate(-107.51999999999998 -147.51999999999998) scale(1.42)">
+      <path fill="#1f64e0" d="M0 322 H108 C134 322 150 204 184 204 C214 204 234 280 256 280 C278 280 298 204 328 204 C362 204 378 322 404 322 H512 V600 H0 Z"/>
+      <path fill="#dbe9fd" d="M-344 350 Q-301 326 -258 350 T-172 350 T-86 350 T0 350 T86 350 T172 350 T258 350 T344 350 T430 350 T516 350 T602 350 T688 350 T774 350 V600 H-344 Z"/>
+      <path fill="#8ec2ff" d="M-344 374 Q-301 350 -258 374 T-172 374 T-86 374 T0 374 T86 374 T172 374 T258 374 T344 374 T430 374 T516 374 T602 374 T688 374 T774 374 V600 H-344 Z"/>
+    </g>
   </g>
-  <text x="121" y="289" font-size="36" letter-spacing="-.8" fill="#cce0f2">Full-stack engineer</text>
+</g>
+  <text x="119" y="289" font-size="36" letter-spacing="-.8" fill="#cce0f2">Product AI Engineer</text>
 </g>
 </g>
 </svg>
