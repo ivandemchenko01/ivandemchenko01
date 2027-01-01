@@ -1,19 +1,10 @@
-<img src="./wave.svg" width="100%" alt="Ivan Demchenko — Product AI Engineer" />
-
 <p>
-<a href="./activity.stl">
-  <picture>
-    <source media="(max-width: 760px)" srcset="./activity-mobile.svg">
-    <img src="./activity.svg" width="100%" alt="Open my GitHub activity in 3D. Year to 1 January 2027 — 10,651 contributions, 281 active days and a 61-day best streak.">
-  </picture>
-</a>
-</p>
-
-<p>
-<picture>
-  <source media="(max-width: 760px)" srcset="./architecture-mobile.svg">
-  <img src="./architecture.svg" width="100%" alt="Solo founder of MeetWave. Led a cross-functional team. Applied AI with LLMs, speech recognition and ML. System architecture for scalability and reliability. AWS infrastructure, CI/CD and security checks.">
-</picture>
+  <a href="./activity.stl">
+    <picture>
+      <source media="(max-width: 760px)" srcset="./profile-mobile.svg">
+      <img src="./profile.svg" width="100%" alt="Ivan Demchenko — Product AI Engineer. Open my GitHub activity in 3D. Year to 1 January 2027 — 10,651 contributions, 281 active days and a 61-day best streak. Solo founder of MeetWave. Led a cross-functional team. Applied AI with LLMs, speech recognition and ML. System architecture for scalability and reliability. AWS infrastructure, CI/CD and security checks.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
