@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="200" viewBox="0 0 1080 200" role="img">
+<title>ITRex Group · Product Engineer (2025 – 2026). Led a cross-functional team building a platform for a clinic. Devscribed · Senior Full-Stack Engineer (2021 – 2025). Promoted to senior in under two years. Mentored new developers.</title>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M208 55V115" fill="none" stroke="#384451" stroke-width="1.4"/>
+<g transform="translate(208 31)" fill="none" stroke="#8ec5b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><circle r="23" stroke="#537c6d" stroke-width="1.5"/><path d="M0 -12 L13 -5.5 0 1 -13 -5.5 Z M-13 0 L0 6.5 13 0 M-13 5.5 L0 12 13 5.5"/></g>
+<text x="1" y="38" font-size="20.5" font-weight="400" letter-spacing="-0.2" fill="#8ec5b2" text-anchor="start">2025 – 2026</text>
+<text x="255" y="40" font-size="26" font-weight="700" letter-spacing="-0.64" fill="#f0f4f8" text-anchor="start">ITRex Group</text>
+<circle cx="425.1" cy="32" r="2.1" fill="#9ca9b7"/>
+<text x="444" y="39" font-size="22.5" font-weight="400" letter-spacing="-0.26" fill="#9ca9b7" text-anchor="start">Product Engineer</text>
+<text x="255" y="79" font-size="22" font-weight="400" letter-spacing="-0.22" fill="#c7d0da" text-anchor="start">Led a cross-functional team building a platform for a clinic.</text>
+<g transform="translate(208 139)" fill="none" stroke="#c7d0da" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><circle r="23" stroke="#384451" stroke-width="1.5"/><path d="M-7 -6 L-13 0 -7 6 M7 -6 L13 0 7 6 M3 -10 L-3 10"/></g>
+<text x="1" y="146" font-size="20.5" font-weight="400" letter-spacing="-0.2" fill="#9ca9b7" text-anchor="start">2021 – 2025</text>
+<text x="255" y="148" font-size="26" font-weight="700" letter-spacing="-0.64" fill="#f0f4f8" text-anchor="start">Devscribed</text>
+<circle cx="409.7" cy="140" r="2.1" fill="#9ca9b7"/>
+<text x="429" y="147" font-size="22.5" font-weight="400" letter-spacing="-0.26" fill="#9ca9b7" text-anchor="start">Senior Full-Stack Engineer</text>
+<text x="255" y="187" font-size="22" font-weight="400" letter-spacing="-0.22" fill="#c7d0da" text-anchor="start">Promoted to senior in under two years. Mentored new developers.</text>
+</g>
+</svg>
